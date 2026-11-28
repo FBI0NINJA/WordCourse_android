@@ -1,0 +1,27 @@
+{
+  "_help": "بياناتك",
+  "ownerName": "Ahmed Sayed",
+  "ownerSubtitle": "Math & Office Courses",
+  "bannerLine1": "Microsoft",
+  "bannerLine2": "Word",
+  "bannerPill": "كورس متكامل",
+  "bannerTagline": "تعلم من الصفر حتى الإحتراف",
+  "links": {
+    "moreCourses": "",
+    "notes": "",
+    "assignments": "",
+    "faq": ""
+  },
+  "lessons": [
+    { "id": 1, "title": "الدرس الأول : التعرف على برنامج Word", "duration": "12:45", "icon": "word", "url": "هنا لينك الفيديوهات" },
+    { "id": 2, "title": "الدرس الثاني : تنسيق النصوص", "duration": "15:20", "icon": "aa", "url": "" },
+    { "id": 3, "title": "الدرس الثالث : إدراج الجداول", "duration": "14:10", "icon": "table", "url": "" },
+    { "id": 4, "title": "الدرس الرابع : الصور والأشكال", "duration": "13:50", "icon": "image", "url": "" },
+    { "id": 5, "title": "الدرس الخامس : تنسيق الفقرات", "duration": "11:30", "icon": "aa", "url": "" },
+    { "id": 6, "title": "الدرس السادس : الرؤوس والتذييلات", "duration": "10:15", "icon": "word", "url": "" },
+    { "id": 7, "title": "الدرس السابع : ترقيم الصفحات", "duration": "09:40", "icon": "word", "url": "" },
+    { "id": 8, "title": "الدرس الثامن : المراجعة والتدقيق", "duration": "12:05", "icon": "word", "url": "" },
+    { "id": 9, "title": "الدرس التاسع : الطباعة والتصدير PDF", "duration": "08:55", "icon": "word", "url": "" },
+    { "id": 10, "title": "الدرس العاشر : مشروع تطبيقي", "duration": "20:00", "icon": "word", "url": "" }
+  ]
+}
